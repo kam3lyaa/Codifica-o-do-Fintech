@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+body{
+    background-image: url('./Assets/Img/Fundo.png');
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+}
+
+h1{
+    font-family: "Roboto", sans-serif;
+    font-size: 50px;
+    text-shadow: 3px 5px 8px rgb(0, 0, 0, 0.25);
+    
+}
+
+#caixa{
+    backdrop-filter: blur(10px);
+}
+
+input::placeholder{
+    color: white;
+    font-family: "Roboto";
+    font-size: 15px;
+}
+
+#link{
+    color: white;
+    transition: 0.3s;
+    text-shadow: 3px 3px 4px rgb(0, 0, 0, 0.20);
+}
+
+#link:hover{
+    transform: scale(1.035);
+}
+
+
+#botao{
+    background-color: rgb(112, 179, 174);
+    transition: 0.3s;
+    font-family: "Rubik", sans-serif;
+    font-weight: 450;
+}
+
+#botao:hover{
+    background-color: rgb(84, 153, 148);
+    transform: scale(1.04);
+}
+
+
+
+
+
